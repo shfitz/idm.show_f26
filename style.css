@@ -16,7 +16,7 @@ body {
   margin: 0;
   height: 100dvh;
   overflow: hidden;
-  background: #1c1c1c url("./images/bookshelves.png") center / cover no-repeat;
+  background: #1c1c1c url("./images/bookshelves.jpg") center / cover no-repeat;
   display: grid;
   place-items: end center;
   color: var(--ink);
@@ -191,7 +191,7 @@ a:focus-visible {
     position: relative;
     width: 100%;
     aspect-ratio: 402 / 1179;
-    background: url("./images/mobilebg.png") center / 100% 100% no-repeat;
+    background: url("./images/mobilebg.jpg") center / 100% 100% no-repeat;
     padding: 33cqw 17cqw 0;     /* top = where title starts, sides = keep off torn edges */
     text-align: center;
     color: var(--ink);
